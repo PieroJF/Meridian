@@ -63,5 +63,5 @@ measurand and the space you have to put the sensor in — not on either being
 
 Standard starting points: JCGM 100 (GUM) for uncertainty; ISO 25178 / surface
 texture literature for speckle behaviour; sensor vendor application notes
-(Micro-Epsilon, Keyence, LMI, RIFTEK) for triangulation geometry and Scheimpflug
+(Micro-Epsilon, Keyence, LMI) for triangulation geometry and Scheimpflug
 optics.
